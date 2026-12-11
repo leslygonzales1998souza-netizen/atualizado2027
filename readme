@@ -1,0 +1,33 @@
+🎧 DJ KV | Press Kit Oficial
+
+Página oficial de apresentação (Press Kit) desenvolvida para o DJ KV, artista da cena funk / Mandelão raiz. O site reúne sua biografia, lançamentos e edits no YouTube, bastidores de produção musical no TikTok e canais diretos para contratação de shows e eventos.
+
+🚀 Tecnologias Utilizadas
+
+• HTML5: Estruturação semântica das seções (Hero, Biografia, Músicas & Sets, TikTok e Contato).
+• CSS3: Estilização moderna com tema escuro (dark mode), identidade visual em vermelho neon (#ff003c), layout responsivo com CSS Grid/Flexbox e navegação fixa com efeito backdrop-filter.
+• JavaScript (Vanilla): Rolagem suave entre seções (smooth scroll), destaque dinâmico do menu conforme a navegação e efeitos visuais ao rolar a página.
+
+📂 Estrutura de Arquivos
+
+Mostrar código
+Baixar SVG do diagrama
+
+✨ Funcionalidades
+
+• Apresentação (Hero): Chamada principal com acesso rápido às músicas e ao contato comercial.
+• Biografia: História, trajetória e identidade musical do artista.
+• Músicas & Sets: Cards organizados com links diretos para ouvir os edits oficiais no YouTube.
+• Produção no TikTok: Seção dedicada aos bastidores, prévias e processo criativo das faixas.
+• Contato Comercial: Botões diretos para orçamento via WhatsApp e acesso ao Instagram oficial (@dj_kv01).
+• 100% Responsivo: Adaptado para visualização em celulares, tablets e computadores.
+
+🌐 Acesso ao Projeto
+
+• Site Online: https://seu-usuario.github.io/dj-kv/ (substitua pelo seu link após ativar o GitHub Pages)
+
+📱 Redes Sociais
+
+• Instagram: @dj_kv01
+• TikTok: @dj_kv01
+Desenvolvido para divulgação artística e comercial do DJ KV.
